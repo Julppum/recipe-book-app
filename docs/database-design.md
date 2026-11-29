@@ -43,6 +43,7 @@ Stores the ingredients categories.
 - category_name (Grain, Pasta, Rice..)
 
 ## Relationships
+
 Recipe Category (1)
         |
         | contains
