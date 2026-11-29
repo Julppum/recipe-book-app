@@ -1,5 +1,5 @@
 # Database design
-
+Version: 1.0 Draft Status: Planning Complete
 ## Current version
 
 ### Recipe Entity
