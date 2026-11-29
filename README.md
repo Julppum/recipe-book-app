@@ -38,7 +38,8 @@ Planned technologies
 - Dart
 - SQLite
 
-Planned Data Structure will be added here once done. 
+Planned Data Structure
+https://github.com/Julppum/recipe-book-app/blob/main/docs/database-design.md 
 
 ------------------------------------------------------------------------------------------------------------
 Development log
