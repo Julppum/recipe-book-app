@@ -12,7 +12,7 @@ Stores recipe information.
 - preparation_time
 - recipe_instructions
 - serving_count (Number of servings)
-- recipe_cateogyr_id
+- recipe_category_id
 
 ### Recipe Category
 Description:
@@ -32,15 +32,15 @@ Stores recipe ingredients.
 - ingredient_name
 - amount_needed
 - ingredient_unit
-- category_id
+- ingredient_category_id
 
 ### Ingredient Category
 Description:
 Stores the ingredients categories. 
 
 #### Planned fields
-- category_id
-- category_name (Grain, Pasta, Rice..)
+- ingredient_category_id
+- ingredient_category_name (Grain, Pasta, Rice..)
 
 ## Relationships
 
